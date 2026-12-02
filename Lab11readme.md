@@ -1,11 +1,13 @@
-# George
 
-NO
+
+# Really awesome project
+
+jack diddily squat
 
 ## Requirements:
 
-- There are none
+- A device
 
 ## Running:
 
-Run with the command `George`
+Run with the command `runmeplease`
