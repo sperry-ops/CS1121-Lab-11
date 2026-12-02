@@ -1,13 +1,21 @@
+<<<<<<< HEAD
 
 
 # Really awesome project
+=======
+# Somehtign awesome
+>>>>>>> 4551b7e (Cool Stuff)
 
-jack diddily squat
+Does nothing
 
 ## Requirements:
 
-- A device
+- A computer maybe
 
 ## Running:
 
+<<<<<<< HEAD
 Run with the command `runmeplease`
+=======
+Run with the command `runplease`
+>>>>>>> 4551b7e (Cool Stuff)
